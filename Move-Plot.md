@@ -4,7 +4,7 @@ Since Version 0.5 it is possible to plot on one drive or even computer and move 
 
 ## Requirements
 
-To make the move plot feature available, your system must have at least two disks available. This can also be an mounted network drive (see below). Furthermore, you have to guarantee that the plotting drive has at least enough capacity to write at least one plot file aka chunk. The plotter advices you, if you haven't enough capacity on your drives, and makes only drives with sufficient capacity selectable.
+To make the move plot feature available, your system must have at least two disks available. This can also be a mounted network drive (see below). Furthermore, you have to guarantee that the plotting drive has enough capacity to write at least one plot file aka chunk. The plotter advises you, if you haven't enough capacity on your drives, and makes only drives with sufficient capacity selectable.
 
 Example:
 
