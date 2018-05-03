@@ -34,7 +34,7 @@ git+https://github.com/ohager/burst-autoplotter.git
 
 # Using network drives
 
-It's also possible to use network drives, or shares. Imagine your mining computer have a drive E: with 4 TiB, but you have a hell of a gaming computer you want to use for plotting. Just do the following:
+It's also possible to use network drives, or shares. Imagine your mining computer has a drive E: with 4 TiB, but you have a hell of a gaming computer you want to use for plotting. Just do the following:
 - make your target drive of your mining computer available in your network (Share drive)
 - mount the drive as administrator (same admin/user autoplotter will use)
    - in command line `net use Z: //BURST-MINER/Drive-E`
