@@ -41,5 +41,3 @@ It's also possible to use network drives, or shares. Imagine your mining compute
 - start autoplotter
 
 Now, when choosing the target drive, you should see the recently mounted drive Z:
-
-> Note: All plots are moved asynchronously, but the last, which will be moved synchronously
